@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Source for icon.png. After editing, regenerate with:
+    rsvg-convert -w 1024 -h 1024 src/gvc/assets/icon.svg -o src/gvc/assets/icon.png
+
+  Layout: title bar is 96 tall; then 4 diff rows, each 182 tall.
+  Each row has 1 code line, 56 tall, vertically centered, with 24 gaps.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcdcde"/>
+      <stop offset="1" stop-color="#c6c6c9"/>
+    </linearGradient>
+    <clipPath id="window">
+      <rect x="85" y="98" width="854" height="824" rx="44"/>
+    </clipPath>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Window shadow -->
+  <rect x="85" y="108" width="854" height="824" rx="44" fill="#000000" fill-opacity="0.35" filter="url(#blur)"/>
+
+  <g clip-path="url(#window)">
+    <!-- Title bar -->
+    <rect x="85" y="98" width="854" height="96" fill="url(#titlebar)"/>
+
+    <!-- Rows: context, removed, added, context -->
+    <rect x="181" y="194" width="758" height="182" fill="#ffffff"/>
+    <rect x="181" y="376" width="758" height="182" fill="#ff3333"/>
+    <rect x="181" y="558" width="758" height="182" fill="#30dc4e"/>
+    <rect x="181" y="740" width="758" height="182" fill="#ffffff"/>
+
+    <!-- Gutter -->
+    <rect x="85" y="194" width="96" height="182" fill="#c4c4c4"/>
+    <rect x="85" y="376" width="96" height="182" fill="#9c9c9c"/>
+    <rect x="85" y="558" width="96" height="182" fill="#acacac"/>
+    <rect x="85" y="740" width="96" height="182" fill="#c4c4c4"/>
+    <rect x="171" y="194" width="10" height="728" fill="#000000" fill-opacity="0.15"/>
+
+    <!-- Title bar divider -->
+    <rect x="85" y="190" width="854" height="4" fill="#a9a9ac"/>
+  </g>
+
+  <!-- Window edge -->
+  <rect x="86.5" y="99.5" width="851" height="821" rx="42.5" fill="none" stroke="#000000" stroke-opacity="0.18" stroke-width="3"/>
+
+  <!-- Traffic lights -->
+  <g stroke-width="3">
+    <circle cx="139" cy="146" r="30.5" fill="#ff4b47" stroke="#d63a36"/>
+    <circle cx="221" cy="146" r="30.5" fill="#fdbc33" stroke="#d99a20"/>
+    <circle cx="303" cy="146" r="30.5" fill="#1fc84c" stroke="#15a03a"/>
+  </g>
+
+  <!-- Code lines -->
+  <g fill="#666666">
+    <rect x="234" y="257" width="126" height="56"/>
+    <rect x="384" y="257" width="190" height="56"/>
+    <rect x="598" y="257" width="188" height="56"/>
+  </g>
+  <g fill="#cc0000">
+    <rect x="234" y="439" width="260" height="56"/>
+    <rect x="518" y="439" width="100" height="56"/>
+    <rect x="642" y="439" width="148" height="56"/>
+  </g>
+  <g fill="#079128">
+    <rect x="234" y="621" width="260" height="56"/>
+    <rect x="518" y="621" width="146" height="56"/>
+    <rect x="688" y="621" width="160" height="56"/>
+  </g>
+  <g fill="#666666">
+    <rect x="234" y="803" width="126" height="56"/>
+    <rect x="384" y="803" width="106" height="56"/>
+    <rect x="514" y="803" width="236" height="56"/>
+  </g>
+</svg>

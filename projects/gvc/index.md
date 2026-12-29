@@ -6,7 +6,8 @@ subtitle_hidden_from_page_header: true
 summary: >
     A lightweight macOS GUI for viewing git diff output.
     The ease of a visual diff viewer, the power of a command-line diffing tool.
-logo_filename: logo.png
+logo_filename: logo.svg
+logo_png_filename: logo.png
 started_on: 2026-03-31
 ended_on: ongoing
 x_started_on_source: first commit in git repo
